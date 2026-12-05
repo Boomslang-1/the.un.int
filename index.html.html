@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Unnecessary Internet</title>
+<meta name="description" content="A little corner of the internet where nothing is particularly important. Dilemmas, questions and random discoveries.">
+<link rel="canonical" href="https://freegamecredit.store">
+<meta property="og:title" content="The Unnecessary Internet"><meta property="og:url" content="https://freegamecredit.store"><meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f1eee5;--ink:#161512;--mute:#6b675e;--acc:#c6f432;--line:#16151233;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#151410;--ink:#f1eee5;--mute:#a09c90;--line:#f1eee533}}
+:root[data-theme="dark"]{--paper:#151410;--ink:#f1eee5;--mute:#a09c90;--line:#f1eee533}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.55 "Instrument Sans",system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3,.disp{font-family:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;line-height:.98;letter-spacing:-.025em;margin:0}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding:18px 0;border-bottom:1px solid var(--line)}
+nav .brand{font:800 1.1rem "Bricolage Grotesque",sans-serif;text-decoration:none;margin-right:auto}
+nav a:not(.brand){text-decoration:none;color:var(--mute);font-weight:500;padding:8px 0}
+nav a:hover{color:var(--ink)}
+button{font:inherit;cursor:pointer;color:inherit}
+.btn{border:1px solid var(--ink);background:transparent;padding:12px 20px;min-height:46px;border-radius:4px;font-weight:600;transition:transform .15s,background .15s}
+.btn:hover{background:var(--ink);color:var(--paper)}.btn:active{transform:scale(.97)}
+.btn.p{background:var(--ink);color:var(--paper)}.btn.p:hover{background:var(--acc);color:#161512;border-color:#161512}
+.btn.a{background:var(--acc);color:#161512;border-color:#161512}
+.sm{padding:8px 14px;min-height:40px;font-size:.95rem}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.hero{padding:clamp(40px,9vw,110px) 0 48px}
+.hero h1{font-size:clamp(2.7rem,10.5vw,7.6rem);font-weight:800;max-width:11ch;text-wrap:balance}
+.hero p{max-width:34ch;font-size:1.25rem;color:var(--mute);margin:24px 0 28px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.mini{border:1px solid var(--ink);padding:clamp(18px,4vw,36px);margin:12px 0 56px}
+.mini h2{font-size:clamp(1.3rem,3vw,1.9rem);margin-bottom:6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:18px 0 64px}
+.card{display:flex;flex-direction:column;justify-content:space-between;min-height:260px;padding:24px;text-decoration:none;border:1px solid var(--ink);transition:transform .2s}
+.card:hover{transform:translateY(-5px)}
+.card h3{font-size:2rem}.card p{margin:10px 0 24px;max-width:28ch}
+.c1{background:var(--acc);color:#161512}.c2{background:#161512;color:#f1eee5}
+.sec{padding:40px 0 64px;border-top:1px solid var(--line)}
+.sec h2{font-size:clamp(1.9rem,5vw,3.4rem);max-width:16ch;margin-bottom:18px}
+.sec p{max-width:56ch;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--mute);font-size:.95rem}
+.exp{padding:28px 0 72px}
+.back{color:var(--mute);text-decoration:none}
+.meta{color:var(--mute);margin:26px 0 8px}
+.bar{height:3px;background:var(--line);margin-bottom:28px}.bar i{display:block;height:100%;background:var(--ink);transition:width .4s}
+.q{font-size:clamp(1.9rem,6vw,4rem);font-weight:800;max-width:18ch;margin-bottom:26px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:640px){.opts{grid-template-columns:1fr}}
+.opt{text-align:left;border:1px solid var(--ink);background:transparent;padding:22px;min-height:150px;font-size:1.2rem;font-weight:500;transition:background .2s,opacity .3s,transform .2s}
+.opt b{display:block;font:800 1.6rem "Bricolage Grotesque",sans-serif;margin-bottom:10px}
+.opt:hover{background:var(--acc);color:#161512}
+.opt.on{background:var(--acc);color:#161512;animation:pop .35s}.opt.off{opacity:.45}
+@keyframes pop{50%{transform:scale(1.025)}}
+.cmt{font-size:1.25rem;max-width:44ch;margin:24px 0 0;animation:fade .5s}
+@keyframes fade{from{opacity:0}}
+textarea{width:100%;min-height:120px;font:inherit;padding:14px;border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:4px;margin-top:8px}
+.ex{border-left:3px solid var(--acc);padding:4px 0 4px 14px;margin:22px 0;color:var(--mute);max-width:56ch}
+.ex small{display:block;font-weight:600;color:var(--ink)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tab[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.give{display:block;width:100%;padding:clamp(40px,10vw,90px) 16px;font:800 clamp(2rem,8vw,5rem) "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;background:var(--acc);color:#161512;border:1px solid #161512;transition:transform .15s}
+.give:active{transform:scale(.985)}
+.res{border:1px solid var(--ink);padding:clamp(20px,4vw,40px);margin:16px 0;animation:fade .5s}
+.res h2{font-size:clamp(1.6rem,4vw,2.6rem);margin:8px 0 14px}.res .t{font-size:1.25rem;max-width:50ch}.res em{display:block;color:var(--mute);margin-top:14px}
+.tag{font-weight:600;color:var(--mute)}
+ul.l{list-style:none;padding:0;margin:0}.l li{border-top:1px solid var(--line);padding:14px 0}
+.l p{margin:0 0 6px}.aq{color:var(--mute);font-size:.95rem}
+#t{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:4px;opacity:0;pointer-events:none;transition:.25s;z-index:9}
+#t.s{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="w">
+<nav aria-label="Main"><a class="brand" href="#home">The Unnecessary Internet</a><a href="#home">Home</a><a href="#experiences">Experiences</a><a href="#about">About</a><button class="btn sm a" data-a="sp">Surprise me</button></nav>
+<main id="app" tabindex="-1"></main>
+<footer>The Unnecessary Internet. Made for no particular reason. Your answers and favourites stay in this browser. Dilemma choices are yours alone, not community votes.</footer>
+</div>
+<div id="t" role="status" aria-live="polite"></div>
+<script>
+const D=[
+["Know every language but never speak again","Speak every language but never understand anyone","Either way, you’re the most frustrating guest at every dinner party."],
+["Relive your best day once","Erase your worst day forever","Nostalgia versus relief. Most people regret their pick for about four minutes."],
+["Unlimited money, no free time","Unlimited free time, survival-level money","You’ve just described every career decision, with the dial turned up."],
+["Always know when someone is lying","Never be able to lie yourself","Congratulations. You can no longer attend birthday parties."],
+["Pause time whenever you like","Rewind any moment by ten seconds","Pausing is for planners. Rewinding is for people who texted the wrong chat."],
+["Everyone remembers everything you say","Everyone forgets everything you do","One of these is a legacy. The other is a loophole."],
+["Be incredibly talented at something you hate","Be average at something you love","The hobby survives only if nobody grades it."],
+["Your phone is always at 1% but never dies","Your phone is always full but reads every notification aloud in your mother’s voice","You’ve chosen between anxiety and accountability."],
+["Be the best in the world at a sport nobody watches","Be the 4,000th best at the most popular sport","Fame versus rank. One comes with a trophy shelf that nobody visits."],
+["Only ever hear the last 30 seconds of every song","Only ever hear the first 30 seconds of every song","Beginnings are hooks. Endings are payoffs. Choose your personality."]];
+const Q=[
+["What’s an extremely specific hill you’re willing to die on?","Cereal goes in the bowl before the milk, and I will not be taking questions."],
+["What is something everybody pretends to understand?","How taxes work. We all nod. Nobody knows."],
+["What is the most useless talent you possess?","I can tell which of three identical pens is mine by the sound it makes when dropped."],
+["What’s a completely irrational thing that annoys you?","Being asked “Can I borrow you for a second?” I am not a library book."],
+["If your life had a loading screen, what would it say?","Please wait: rebuilding your confidence from Tuesday’s backup."],
+["What’s a social rule you would remove immediately?","“We should hang out soon!” when both people know it’s fiction."],
+["What did you believe for an embarrassingly long time?","I thought “for all intensive purposes” was correct until my thirties."],
+["What tiny object in your home deserves a medal?",""],
+["What would you put on a sign at the entrance to your brain?",""],
+["What’s a rule you follow that nobody ever told you?",""]];
+const C=["Strange but true","Absurd hypothetical","Creative prompt","Tiny challenge","Weird question","Fictional scenario","Unexpected observation","Something to think about"];
+const R=[
+[0,"Cube-shaped evidence","Wombats produce cube-shaped droppings.","Their intestines do the shaping. Nobody asked for the engineering."],
+[0,"Three hearts, no regrets","Octopuses have three hearts.","Two for the gills, one for everyone else."],
+[0,"Berry confusion","Botanically, bananas are berries and strawberries are not.","Botany is not interested in your lunch."],
+[0,"The official animal","Scotland’s national animal is the unicorn.","It has been for centuries, and nobody has filed a complaint."],
+[1,"Mayor Seagull","A seagull is elected mayor. What is its first law?","Chips become municipal property. Obviously."],
+[1,"Wrong clocks","Every clock on Earth is wrong by a different random amount. How long until society adapts?","Probably two days. Meetings would simply become suggestions."],
+[1,"Stage whisper","You wake up able to speak only in a stage whisper. How does your week go?","Your secrets are now a public service."],
+[1,"Stair drift","Every staircase in the world changes by one centimetre overnight.","The whole world trips once, then pretends it didn’t."],
+[2,"Haunted apology","Write the apology a haunted house sends after a bad review.","Include a coupon. It’s the least the ghosts can do."],
+[2,"Flag for Tuesday","Design a flag for your most average Tuesday.","Colours, symbol, motto. Take it seriously."],
+[2,"Kitchen documentary","Describe your kitchen as a nature documentary.","Narrate the fridge at dusk."],
+[2,"Almost holiday","Invent a holiday that celebrates something that almost happened.","Include the traditional food."],
+[3,"Interesting.","For ten minutes, say “interesting” before every answer you give.","Notice what it does to your confidence."],
+[3,"No letter E","Write one sentence without the letter “e”.","Harder than it looks, and surprisingly smug when it works."],
+[3,"Unphotographed","Photograph something nobody would ever photograph. Keep it for no reason.","Congratulations, you are a curator."],
+[3,"Mood match","Find something nearby that matches your mood. Hold it for a minute.","It’s allowed to be a spoon."],
+[4,"Soup that gave up","Is a cereal bowl just soup that gave up?","The milk would like a word."],
+[4,"Passwords","How many of your passwords are secretly grudges?","Be honest about the 2019 one."],
+[4,"The new button","If you could add one button to every elevator, what would it do?","“Skip small talk” is taken."],
+[4,"The follow-up","Who decided “hello” needs a question attached?","And why do we all answer “good”?"],
+[5,"The last lighthouse","The last lighthouse keeper receives a radio call from a ship that doesn’t exist.","It gives a very precise arrival time."],
+[5,"The vending machine","You inherit a small town’s only vending machine. Something about it is wrong.","Why is it always stocked on Sundays?"],
+[5,"The tour","A museum guide realises the exhibit has been rearranging itself every night.","Management says it’s “for visitor engagement.”"],
+[5,"Same cake","Two rival bakers discover they are secretly using the same stolen recipe.","Who stole it first?"],
+[6,"Are you still watching?","“Are you still watching?” is a tiny audit of your evening.","The honest answer is sometimes “no, I’m just here.”"],
+[6,"Parking lot","A parking lot is a city where nobody lives and everyone is briefly annoyed.","It still has traffic laws and a mayor of sorts."],
+[6,"Loading bars","A loading bar is a promise we all agreed not to check.","It stalls at 99% out of pure theatre."],
+[6,"Handwriting","Handwriting is mostly a record of how rushed you were.","Look at an old shopping list and read your mood."],
+[7,"Your younger self","What would your younger self find boring about your life? What would they find wildly impressive?","Both answers are probably true."],
+[7,"Unwatched habits","Which of your habits would you keep if nobody could ever see you?","The answer is a small portrait."],
+[7,"Outlasted","What do you own that has outlasted three versions of you?","Someone has to hold the memories."],
+[7,"Autopilot","What do you now do on autopilot that used to be hard?","Remember how it felt before it was easy."]];
+const $=s=>document.querySelector(s),mem={};
+const ld=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):(k in mem?mem[k]:d)}catch(e){return k in mem?mem[k]:d}};
+const sv=(k,v)=>{mem[k]=v;try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const track=(e,p={})=>{try{(window.__uiEvents=window.__uiEvents||[]).push(Object.assign({e},p))}catch(_){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const rnd=n=>Math.floor(Math.random()*n);
+const toast=m=>{const t=$("#t");t.textContent=m;t.className="s";clearTimeout(toast.i);toast.i=setTimeout(()=>t.className="",2200)};
+const go=h=>{location.hash=h};
+const mark=n=>{const r=ld("ui:r",[]).filter(x=>x!=n);r.unshift(n);sv("ui:r",r.slice(0,3))};
+const view=(h,t)=>{$("#app").innerHTML=h;document.title=(t?t+" | ":"")+"The Unnecessary Internet"};
+async function cp(t,ok){try{await navigator.clipboard.writeText(t);toast(ok||"Copied")}catch(e){toast("Couldn’t copy. Select the text instead.")}}
+async function share(title,text,hash){const url=location.href.split("#")[0]+"#"+hash;track("content_shared",{x:title});
+ try{if(navigator.share){await navigator.share({title,text,url});return}}catch(e){if(e&&e.name==="AbortError")return}
+ cp(text+"\n"+url,"Link copied")}
+let di=0,qi=0,ed=null,rf=-1,rc=null,rv="d",hd=rnd(D.length),hv=null;
+const tpl=(d,c,a)=>["a","b"].map((k,j)=>`<button class="opt ${c?(c==k?"on":"off"):""}" data-a="${a}" data-v="${k}" ${c?`aria-pressed="${c==k}"`:""}><b>${k.toUpperCase()}</b>${d[j]}</button>`).join("");
+function home(){mark("Home");const d=D[hd],r=ld("ui:r",[]).filter(x=>x!="Home");
+view(`<section class="hero"><h1>THE INTERNET HAS ENOUGH SERIOUS THINGS.</h1><p>Welcome to a little corner of the internet where nothing is particularly important.</p><div class="row"><a class="btn p" href="#experiences" style="text-decoration:none">Explore something unnecessary →</a><button class="btn" data-a="sp">Surprise me</button></div>${r.length?`<p style="font-size:1rem;margin:20px 0 0">Recently: ${r.join(", ")}</p>`:""}</section>
+<section class="mini" aria-label="Try one now"><h2>Try one right now. Would you rather…</h2><div class="opts" style="margin-top:18px">${tpl(d,hv,"hp")}</div>${hv?`<p class="cmt">${d[2]}</p><div class="row"><button class="btn sm" data-a="hn">Another one</button><a class="btn sm" style="text-decoration:none" href="#impossible-choice">Open the full collection</a></div>`:""}</section>
+<section id="experiences"><div class="cards"><a class="card c1" href="#impossible-choice"><div><h3>The Impossible Choice</h3><p>${D.length} dilemmas with no good answer.</p></div><span>Pick a side →</span></a><a class="card c2" href="#nobody-asked"><div><h3>Nobody Asked</h3><p>Questions you’ll want to answer anyway.</p></div><span>Start writing →</span></a><a class="card" href="#random"><div><h3>Completely Random</h3><p>${R.length} odd things, one button.</p></div><span>Give me something →</span></a></div></section>
+<section class="sec"><h2>Some things are worth it simply because they exist.</h2><p>No accounts, no feeds, no optimising. Just a few small things to poke at, and a link you can send to someone who needs a break.</p></section>
+<section class="sec"><h2>Can’t decide where to start?</h2><button class="btn p" data-a="sp">Surprise me</button></section>`)}
+function about(){mark("About");view(`<section class="exp"><h1 class="q" style="max-width:14ch">About this place</h1><p style="font-size:1.3rem;max-width:40ch">The internet is an enormous place. Somewhere along the way, we made everything productive, optimized and serious.</p><p style="font-size:1.3rem;max-width:40ch">This is a little reminder that not everything needs a purpose.</p><p style="font-size:1.3rem;max-width:40ch">Some things are worth experiencing simply because they exist.</p><div class="row"><a class="btn p" style="text-decoration:none" href="#home">Back home</a></div></section>`,"About")}
+function nf(){view(`<section class="exp"><h1 class="q">404. This page is even more unnecessary than the rest.</h1><p>Nothing lives at this address. Go somewhere that does.</p><div class="row"><a class="btn p" style="text-decoration:none" href="#home">Take me home</a></div></section>`,"Not found")}
+function dil(i){const p=ld("ui:p",{});if(i==null){i=D.findIndex((_,k)=>!p[k]);if(i<0)i=0}if(i>=D.length)i=0;di=i;mark("The Impossible Choice");track("experience_opened",{x:"impossible-choice"});dr()}
+function dr(){const p=ld("ui:p",{}),c=p[di],d=D[di],n=Object.keys(p).length;
+view(`<section class="exp"><a class="back" href="#home">← Home</a><p class="meta">Dilemma ${di+1} of ${D.length}. ${n} answered on this device.</p><div class="bar"><i style="width:${n/D.length*100}%"></i></div><h1 class="q">Would you rather…</h1><div class="opts">${tpl(d,c,"pk")}</div>${c?`<p class="cmt">${d[2]}</p>`:""}${n==D.length?`<p class="cmt">That’s all of them. Your picks are saved here, not tallied anywhere else.</p>`:""}<div class="row"><button class="btn sm" data-a="dp">Previous</button><button class="btn sm ${c?"p":""}" data-a="dn">${c?"Next dilemma":"Skip"}</button><button class="btn sm" data-a="dm">Random</button><button class="btn sm" data-a="ds">Share</button></div></section>`,"The Impossible Choice")}
+function nob(i){if(i==null)i=qi;if(i>=Q.length)i=0;qi=i;ed=null;mark("Nobody Asked");track("experience_opened",{x:"nobody-asked"});nr()}
+function nr(){const a=ld("ui:a",[]),e=a.find(x=>x.id==ed),q=Q[qi];
+view(`<section class="exp"><a class="back" href="#home">← Home</a><p class="meta">Question ${qi+1} of ${Q.length}</p><h1 class="q">${q[0]}</h1><label for="ans" class="meta" style="display:block;margin:0">Your answer. It stays in this browser.</label><textarea id="ans" maxlength="600">${e?esc(e.t):""}</textarea><div class="row"><button class="btn p" data-a="as">${e?"Update answer":"Save answer"}</button><button class="btn" data-a="nn">Another question</button><button class="btn" data-a="nm">Random</button><button class="btn" data-a="ns">Share</button></div>${q[1]?`<div class="ex"><small>Example, written by us, not a visitor</small>${q[1]}</div>`:""}
+<h2 style="font-size:1.8rem;margin:44px 0 8px">Your archive</h2>${a.length?`<ul class="l">${a.map(x=>`<li><p class="aq">${Q[x.q][0]}</p><p>${esc(x.t)}</p><button class="btn sm" data-a="ae" data-v="${x.id}">Edit</button> <button class="btn sm" data-a="ad" data-v="${x.id}">Delete</button></li>`).join("")}</ul>`:`<p style="color:var(--mute)">Nothing here yet. Answer the question above and it will live here, visible only to you.</p>`}</section>`,"Nobody Asked")}
+function rnd2(i){mark("Completely Random");track("experience_opened",{x:"random"});if(i!=null&&i<R.length){rc=i;rv="d"}rr()}
+function rr(){const f=ld("ui:f",[]),h=ld("ui:h",[]),e=rc!=null?R[rc]:null,list=ids=>ids.length?`<ul class="l">${ids.map(i=>`<li><button class="btn sm" data-a="sh" data-v="${i}">${R[i][1]}</button> <span class="tag">${C[R[i][0]]}</span></li>`).join("")}</ul>`:`<p style="color:var(--mute)">${rv=="f"?"No favourites yet. Save something you like.":"No history yet. Press the big button."}</p>`;
+view(`<section class="exp"><a class="back" href="#home">← Home</a><p class="meta">Pick a category if you like. Or don’t.</p><div class="tabs" role="group" aria-label="Category">${[-1,...C.keys()].map(k=>`<button class="btn sm tab" aria-pressed="${rf==k}" data-a="rc" data-v="${k}">${k<0?"Anything":C[k]}</button>`).join("")}</div><button class="give" data-a="gv">Give me something.</button>${rv=="d"&&e?`<article class="res"><span class="tag">${C[e[0]]}</span><h2>${e[1]}</h2><p class="t">${e[2]}</p>${e[3]?`<em>${e[3]}</em>`:""}<div class="row"><button class="btn sm" data-a="fv" aria-pressed="${f.includes(rc)}">${f.includes(rc)?"Saved ✓":"Save"}</button><button class="btn sm" data-a="rcp">Copy</button><button class="btn sm" data-a="rs">Share</button><button class="btn sm p" data-a="gv">Another</button></div></article>`:""}
+<div class="tabs" role="group" aria-label="View"><button class="btn sm tab" aria-pressed="${rv=="d"}" data-a="rt" data-v="d">Discovery</button><button class="btn sm tab" aria-pressed="${rv=="f"}" data-a="rt" data-v="f">Favourites (${f.length})</button><button class="btn sm tab" aria-pressed="${rv=="h"}" data-a="rt" data-v="h">History (${h.length})</button></div>${rv=="f"?list(f):rv=="h"?list(h):""}</section>`,"Completely Random")}
+const A={
+ sp(){const n=rnd(3);go(n==0?"impossible-choice-"+rnd(D.length):n==1?"nobody-asked-"+rnd(Q.length):"random-"+rnd(R.length))},
+ hp(v){hv=v;track("dilemma_answered",{x:"home"});home()},hn(){hd=(hd+1+rnd(D.length-1))%D.length;hv=null;home()},
+ pk(v){const p=ld("ui:p",{});p[di]=v;sv("ui:p",p);track("dilemma_answered",{x:di});if(Object.keys(p).length==D.length)track("experience_completed",{x:"impossible-choice"});dr()},
+ dn(){go("impossible-choice-"+(di+1)%D.length)},dp(){go("impossible-choice-"+(di-1+D.length)%D.length)},dm(){go("impossible-choice-"+(di+1+rnd(D.length-1))%D.length)},
+ ds(){share("The Impossible Choice","Would you rather… A: "+D[di][0]+" or B: "+D[di][1]+"?","impossible-choice-"+di)},
+ nn(){go("nobody-asked-"+(qi+1)%Q.length)},nm(){go("nobody-asked-"+(qi+1+rnd(Q.length-1))%Q.length)},ns(){share("Nobody Asked",Q[qi][0],"nobody-asked-"+qi)},
+ as(){const t=$("#ans").value.trim();if(!t){toast("Write something first");return}let a=ld("ui:a",[]);if(ed)a=a.map(x=>x.id==ed?Object.assign(x,{t}):x);else a.unshift({id:Date.now(),q:qi,t});sv("ui:a",a);track("answer_submitted");toast(ed?"Updated":"Saved");ed=null;nr()},
+ ae(v){ed=+v;const a=ld("ui:a",[]).find(x=>x.id==ed);if(a)qi=a.q;nr();$("#ans").focus()},
+ ad(v){sv("ui:a",ld("ui:a",[]).filter(x=>x.id!=v));toast("Deleted");nr()},
+ rc(v){rf=+v},
+ gv(){const pool=R.map((_,i)=>i).filter(i=>(rf<0||R[i][0]==rf)&&(i!=rc||R.filter(x=>rf<0||x[0]==rf).length<2));rc=pool[rnd(pool.length)];sv("ui:h",[rc,...ld("ui:h",[]).filter(x=>x!=rc)].slice(0,30));track("discovery_generated");rv="d";rr()},
+ fv(){const f=ld("ui:f",[]);const i=f.indexOf(rc);if(i<0){f.unshift(rc);track("content_favourited")}else f.splice(i,1);sv("ui:f",f);rr()},
+ rcp(){cp(R[rc][1]+": "+R[rc][2])},rs(){share("Completely Random",R[rc][1]+": "+R[rc][2],"random-"+rc)},
+ sh(v){rc=+v;rv="d";rr()},rt(v){rv=v;rr()}};
+A.rc=function(v){rf=+v;if(rc!=null&&rf>=0&&R[rc][0]!=rf)rc=null;rr()};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(b&&A[b.dataset.a])A[b.dataset.a](b.dataset.v)});
+function route(){const h=location.hash.slice(1)||"home";let m;
+ if(h=="home"||h=="experiences"){home();if(h=="experiences"){const x=$("#experiences");x&&x.scrollIntoView()}else scrollTo(0,0);return}
+ if(h=="about")about();else if(m=h.match(/^impossible-choice(?:-(\d+))?$/))dil(m[1]==null?null:+m[1]);else if(m=h.match(/^nobody-asked(?:-(\d+))?$/))nob(m[1]==null?null:+m[1]);else if(m=h.match(/^random(?:-(\d+))?$/))rnd2(m[1]==null?null:+m[1]);else nf();
+ scrollTo(0,0)}
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
